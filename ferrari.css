@@ -1,0 +1,261 @@
+
+body{
+	color: darkgoldenrod;
+	background:url(data:image/jpeg;base64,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);
+}	
+
+.ia-container {
+	width: 685px;
+	margin: 20px auto;
+	overflow: hidden;
+	box-shadow: 1px 1px 4px rgba(0,0,0,0.08);
+}
+.ia-container figure {
+    position: absolute;
+	top: 0;
+	left: 50px; /* width of visible piece */
+	width: 335px;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.6);
+    transition: all 0.3s ease-in-out;
+}
+.ia-container > figure {
+    position: relative;
+	left: 0 !important;
+}
+.ia-container img {
+	display: block;
+	width: 100%;
+}
+.ia-container input {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 50px; /* just cover visible part */
+	height: 100%;
+	cursor: pointer;
+	border: 0;
+	padding: 0;
+    opacity: 0;
+	z-index: 100;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+}
+.ia-container input:checked{
+	width: 5px;
+	left: auto;
+	right: 0px;
+}
+.ia-container input:checked ~ figure {
+    left: 335px;
+    transition: all 0.7s ease-in-out;
+}
+.ia-container figcaption {
+	width: 100%;
+	height: 100%;
+	background: rgba(87, 73, 81, 0.1);
+	position: absolute;
+	top: 0px;
+    transition: all 0.2s linear;
+}
+
+.ia-container figcaption span {
+	position: absolute;
+	top: 40%;
+	margin-top: -30px;
+	right: 20px;
+	left: 20px;
+	overflow: hidden;
+	text-align: center;
+	background: rgba(87, 73, 81, 0.3);
+	line-height: 20px;
+	font-size: 18px;
+    opacity: 0;
+	text-transform: uppercase;
+	letter-spacing: 4px;
+	font-weight: 700;
+	padding: 20px;
+	color: #fff;
+	text-shadow: 1px 1px 1px rgba(0,0,0,0.1);
+} 
+.ia-container input:checked + figcaption,
+.ia-container input:checked:hover + figcaption{
+	background: rgba(87, 73, 81, 0);
+}
+.ia-container input:checked + figcaption span {
+    transition: all 0.4s ease-in-out 0.5s;
+	opacity: 1;
+	top: 50%;
+}
+.ia-container #ia-selector-last:checked + figcaption span {
+	transition-delay: 0.3s;
+}
+.ia-container input:hover + figcaption {
+	background: rgba(87, 73, 81, 0.03);
+}
+.ia-container input:checked ~ figure input{
+    z-index: 1;
+}
+@media screen and (max-width: 720px) {
+    .ia-container { 
+		width: 540px; 
+	}
+	
+	.ia-container figure { 
+		left: 40px; 
+		width: 260px; 
+	}
+	
+	.ia-container input { 
+		width: 40px; 
+	}
+	
+	.ia-container input:checked ~ figure { 
+		left: 260px; 
+	}
+	
+	.ia-container figcaption span { 
+		font-size: 16px; 
+	}
+}
+
+@media screen and (max-width: 520px) {
+    .ia-container { 
+		width: 320px; 
+	}
+	
+	.ia-container figure { 
+		left: 20px; 
+		width: 180px; 
+	}
+	
+	.ia-container input { 
+		width: 20px; 
+	}
+	
+	.ia-container input:checked ~ figure { 
+		left: 180px; 
+	}
+	
+	.ia-container figcaption span { 
+		font-size: 12px; 
+		letter-spacing: 2px; 
+		padding: 10px; 
+		margin-top: -20px; 
+	} 
+
+}
+
+/* Configuraciones universales */
+:root{
+    --bg: #f5f7fb;
+    --card-bg: #ffffff;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --accent-600: #1e40af;
+}
+/*Selector universal*/
+*{box-sizing:border-box} /*Configuración de borde del contenido general de la webpage*/
+html,body{height:100%} /*Tamaño del body y webpage general*/
+body{
+    margin:0; /*Margen del body*/
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; /*Tipo de fuente adaptable al sistema operativo*/
+    background:var(--bg); /*Color de fondo de la webpage*/
+    color:#0f172a; /*Color del texto general*/
+    -webkit-font-smoothing:antialiased; /*Mejora la visibilidad de las fuentes en navegadores WebKit */
+}
+ /*Contenedor*/
+.container{
+    max-width:1100px; /*Ancho máximo del contenedor*/
+    margin:32px auto; /*Margen superior e inferior de 32px, y centrado horizontalmente*/
+    padding:0 16px 48px; /*Espaciado lateral e inferior*/
+}
+/*Título de la página*/
+.page-title{
+    text-align:center; /*Alineación central del título*/
+    margin:0 0 24px; /*Margen inferior de 24px*/
+    font-weight:600; /*Tamaño de la fuente del título*/
+}
+/*Estilo general de las tarjetas agrupadas*/
+.cards{
+    display:grid; /*Formato grid (celdas)*/
+    grid-template-columns:repeat(1,1fr); /*Formato de columna, 1,1,fr significa 1 fracción de la grilla que sería 1 fracción del espacio disponible*/
+    gap:20px; /*Indicación de espacio entre celdas*/
+}
+/*Configuración de las tarjetas*/
+.card{
+    display:flex; /*Visualización en columna*/
+    flex-direction:column; /*Organización vertical en columnas*/
+    background:var(--card-bg); /*Color de fondo de la tarjeta*/
+    border-radius:12px; /*Bordes redondeados*/
+    overflow:hidden; /*Oculta el contenido que excede los límites de la tarjeta*/
+    box-shadow:0 6px 18px rgba(14,23,41,0.06); /*Sombra de la tarjeta*/
+    transition:transform .22s ease, box-shadow .22s ease; /*Transición suave para transformaciones y cambios de sombra al interactuar con la tarjeta*/
+}
+.card:hover{transform:translateY(-6px); box-shadow:0 12px 30px rgba(14,23,41,0.12)} /*Aplicar efecto al colocar el cursor sobre la tarjeta*/
+/*Contenido multimedia de la tarjeta (imágenes)*/
+.card-media{
+    width:100%; /*Ancho del contenedor multimedia*/
+    aspect-ratio: 16/9;  /*Indica la relación de aspecto de la imagen en base a 16 : 9  que son 16 unidades de ancho por 9 unidades de alto*/
+    overflow:hidden; /*Oculta el contenido que excede los límites del contenedor*/
+    background:linear-gradient(90deg, rgba(0,0,0,0.04), rgba(0,0,0,0.02)); /*Genera un gradiente lineal(Color gradiente, que poco a poco reduce su opacidad) para el fondo del contenedor multimedia*/
+}
+.card-media img{
+    width:100%; /*Ancho de la imagen*/
+    height:100%; /*Alto de la imagen*/
+    object-fit:cover; /*Ajusta la imagen para cubrir completamente el contenedor, recortando si es necesario para mantener la proporción*/
+    display:block; /*Elimina el espacio debajo de la imagen causado por su naturaleza inline( */
+    transition:transform .6s ease; /*Transición suave para transformaciones al interactuar con la imagen*/
+}
+.card:hover .card-media img{ transform:scale(1.06) } 
+/*Contenido de la card*/
+.card-body{
+    padding:16px; /*Espaciado interno de la tarjeta*/
+    display:flex; /*Contenido flexible*/
+    flex-direction:column; /*Vertical en columnas*/
+    gap:12px; /*Espaciado entre elementos internos*/
+}
+.card-title{
+    margin:0; /*Margen del título nulo*/
+    font-size:1.05rem; /*Tamaño de la fuente utilizando configuración de tamaño*/
+}
+.card-text{
+    margin:0;/*Margen nulo*/
+    color:var(--muted); /*Color de la letra en base a variable Muted*/
+    font-size:0.95rem; /*Tamaño de la fuente utilizando configuración de tamaño*/
+    line-height:1.45; /*Altura de línea para mejorar la legibilidad del texto*/
+}
+.card-tags{display:flex; gap:8px; flex-wrap:wrap} 
+/*Contenedor de etiquetas, con visualización flexible, espacio entre etiquetas de 8px y permite que las etiquetas se envuelvan a la siguiente línea si no caben en una sola línea*/
+.tag{ /*Estilo de etiquetas*/
+    background:#eef2ff; /*Color de fondo de las etiquetas*/
+    color:var(--accent-600); /*Color de la letra en base a variable*/
+    padding:4px 8px; /*Espaciado interno de las etiquetas*/
+    font-size:0.8rem; /*Tamaño de la fuente*/
+    border-radius:999px; /*Bordes redondeados para las etiquetas*/
+}
+.card-btn{ /*Estilo del botón*/
+    margin-top:auto; /*Ajuste vertical en base a la disposición flexible*/
+    align-self:flex-start; /*Alineación del contenido - horizontal en este caso*/
+    text-decoration:none; /*Elimina decoración de texto*/
+    background:var(--accent); /*Color de fondo del botón en base a variable*/
+    color:white; /*Color de la letra*/
+    padding:8px 12px; /*Espaciado interno del botón*/
+    border-radius:8px; /*Formato redondeado*/
+    font-weight:600; /*Tamaño de la fuente*/
+    transition:background .18s ease, transform .12s ease; /*Transición suave para transformaciones y cambios de fondo*/
+}
+.card-btn:hover{ background:var(--accent-600); transform:translateY(-2px) } 
+/*Efecto al colocar el cursor sobre el botón*/
+
+/* Responsive layout Funciones animadas para la multimedia */
+@media(min-width:640px){ /*Tamaño minimo de 640 píxeles*/
+    .cards{ grid-template-columns:repeat(2,1fr); } /*Formato de columna, 2,1,fr significa 2 fracciones de la grilla que sería 2 fracciones del espacio disponible*/
+}
+@media(min-width:980px){
+    .cards{ grid-template-columns:repeat(4,1fr); }
+    .card{min-height:320px} /*Altura mínima de la tarjeta*/
+}
+
+/* small accessibility helpers - Generar animación de línea subrayando el objeto*/
+a.card-btn:focus{outline:3px solid rgba(37,99,235,0.18); outline-offset:3px}
